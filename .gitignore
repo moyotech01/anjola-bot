@@ -1,0 +1,10 @@
+node_modules/
+auth/
+data/
+.env
+.env.*
+*.bak
+*.log
+.freebuff/
+.kilo/
+.DS_Store

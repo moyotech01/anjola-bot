@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" height="150" role="img" aria-label="Footer — Built by Ilori Moyo (Mr M)">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#67e8f9" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.55"/>
+    </linearGradient>
+    <style>
+      .sig { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.6px; fill: #f8fafc; }
+      .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; letter-spacing: 2.2px; fill: #cffafe; opacity: 0.9; }
+    </style>
+  </defs>
+
+  <path fill="url(#wave1)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,48 C240,12 420,92 660,46 C900,0 1050,68 1200,34 L1200,150 L0,150 Z;
+              M0,36 C240,86 420,10 660,58 C900,96 1050,18 1200,52 L1200,150 L0,150 Z;
+              M0,48 C240,12 420,92 660,46 C900,0 1050,68 1200,34 L1200,150 L0,150 Z"/>
+  </path>
+
+  <path fill="url(#wave2)">
+    <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+      values="M0,74 C200,40 460,106 720,66 C940,34 1080,88 1200,60 L1200,150 L0,150 Z;
+              M0,62 C260,104 460,38 720,76 C940,108 1080,46 1200,72 L1200,150 L0,150 Z;
+              M0,74 C200,40 460,106 720,66 C940,34 1080,88 1200,60 L1200,150 L0,150 Z"/>
+  </path>
+
+  <text x="600" y="106" text-anchor="middle" class="sig">
+    Built by <tspan fill="#67e8f9">Ilori Moyo</tspan> <tspan fill="#e9d5ff">(Mr M)</tspan>
+  </text>
+  <text x="600" y="129" text-anchor="middle" class="sub">
+    ANJOLA BOT · V2.9.0 · ARCHIVED · MOYOTECH01
+  </text>
+</svg>
