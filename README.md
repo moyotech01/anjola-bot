@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/github/hero-banner.svg" alt="ANJOLA — Multi-session WhatsApp bot built by Ilori Moyo (Mr M)" width="100%"/>
+  <img src="./assets/github/hero-banner.svg" alt="ANJOLA — Multi-session WhatsApp bot built by Ilori Moyo" width="100%"/>
 
   <br/>
 
@@ -192,13 +192,13 @@ Optional environment variables:
 <div align="center">
 
   <h3><strong>Ilori Moyo (Mr M)</strong></h3>
-  <p>Built by me — <a href="https://github.com/moyotech01">@moyotech01</a></p>
+  <p>Built by me — <a href="https://github.com/imlooyroi">@imlooyroi</a></p>
 
   <p>
-    <a href="https://github.com/moyotech01">
-      <img src="https://img.shields.io/badge/GITHUB-@moyotech01-22d3ee?style=for-the-badge&logo=github&logoColor=67e8f9&labelColor=04050d" alt="GitHub @moyotech01"/>
+    <a href="https://github.com/imlooyroi">
+      <img src="https://img.shields.io/badge/GITHUB-@imlooyroi-22d3ee?style=for-the-badge&logo=github&logoColor=67e8f9&labelColor=04050d" alt="GitHub @imlooyroi"/>
     </a>
-    <a href="https://github.com/moyotech01/anjola-bot">
+    <a href="https://github.com/imlooyroi/anjola-bot">
       <img src="https://img.shields.io/badge/REPO-anjola--bot-a855f7?style=for-the-badge&logo=git&logoColor=c084fc&labelColor=04050d" alt="anjola-bot repository"/>
     </a>
   </p>
@@ -208,5 +208,5 @@ Optional environment variables:
 ---
 
 <div align="center">
-  <img src="./assets/github/footer-wave.svg" alt="Built by Ilori Moyo (Mr M)" width="100%"/>
+  <img src="./assets/github/footer-wave.svg" alt="Built by Ilori Moyo" width="100%"/>
 </div>
